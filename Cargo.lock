@@ -6578,6 +6578,7 @@ dependencies = [
  "image",
  "log",
  "mail-parser",
+ "memchr",
  "parking_lot 0.12.5",
  "png",
  "raw-window-handle",
